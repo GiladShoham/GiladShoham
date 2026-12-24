@@ -873,9 +873,9 @@ We start with what composable architecture actually means, why it matters, and h
   <a href="https://www.instagram.com/shoham.gilad" target="blank"><img align="center"
       src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
       alt="shoham.gilad" height="30" width="40" /></a>
-  <a href="https://fb.com/https://www.facebook.com/gilad.shoham/" target="blank"><img align="center"
+  <a href="https://www.facebook.com/gilad.shoham/" target="blank"><img align="center"
       src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg"
-      alt="https://www.facebook.com/gilad.shoham/" height="30" width="40" /></a>
+      alt="gilad.shoham" height="30" width="40" /></a>
   <a href="https://medium.com/@giladshoham" target="blank"><img align="center"
       src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg"
       alt="@giladshoham" height="30" width="40" /></a>
