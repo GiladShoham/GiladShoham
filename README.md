@@ -39,6 +39,8 @@ Here are some ideas to get you started:
 
 - 📄 Know about my experiences [https://www.linkedin.com/in/shohamgilad/](https://www.linkedin.com/in/shohamgilad/)
 
+- 📸 Follow me on Instagram [@shoham.gilad](https://www.instagram.com/shoham.gilad)
+
 - 🔗 Link tree - https://linktr.ee/shohamgilad
 
 ### Blogs posts
@@ -868,6 +870,9 @@ We start with what composable architecture actually means, why it matters, and h
   <a href="https://linkedin.com/in/shohamgilad" target="blank"><img align="center"
       src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
       alt="shohamgilad" height="30" width="40" /></a>
+  <a href="https://www.instagram.com/shoham.gilad" target="blank"><img align="center"
+      src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
+      alt="shoham.gilad" height="30" width="40" /></a>
   <a href="https://fb.com/https://www.facebook.com/gilad.shoham/" target="blank"><img align="center"
       src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg"
       alt="https://www.facebook.com/gilad.shoham/" height="30" width="40" /></a>
